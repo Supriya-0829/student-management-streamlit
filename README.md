@@ -2,6 +2,10 @@
 
 A public Streamlit dashboard for student records, with an overview, department summary, searchable directory, and add/edit/delete forms.
 
+## Live app
+
+[Open Campus Student Management](https://student-management-app-fncymjvuvbknqhvbyjhqlt.streamlit.app/)
+
 ## Run locally
 
 ```bash
